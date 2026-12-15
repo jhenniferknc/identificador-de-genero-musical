@@ -1,1 +1,14 @@
+# Dataset (baixar separadamente)
 genres/
+genres_original/
+Data/
+
+# Arquivos gerados pelo treino
+caracteristicas.csv
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
